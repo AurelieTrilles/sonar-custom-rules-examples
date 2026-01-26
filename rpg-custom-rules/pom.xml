@@ -13,7 +13,7 @@
 	<inceptionYear>2016</inceptionYear>
 
 	<properties>		
-		<sonar.version>6.7.4</sonar.version>
+		<sonar.version>7.5</sonar.version>
 		<sonarrpg.version>2.3.0.1187</sonarrpg.version>
 	</properties>
 
@@ -39,7 +39,7 @@
 			<groupId>junit</groupId>
 			<artifactId>junit</artifactId>
 			<scope>test</scope>
-			<version>4.11</version>
+			<version>4.13.1</version>
 		</dependency>
 		<dependency>
 			<groupId>org.easytesting</groupId>
